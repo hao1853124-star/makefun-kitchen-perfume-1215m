@@ -66,6 +66,8 @@ def audit(text: str) -> list[str]:
         problems.append("the patch-test safety note is mandatory")
     if "inspired-by" not in lowered or "public notes only" not in lowered:
         problems.append("state plainly that this is an inspired-by blend")
+    if "eyes and flames" not in lowered:
+        problems.append("close with the eyes-and-flames caution")
     return problems
 
 
